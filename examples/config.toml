@@ -1,0 +1,9 @@
+# Same rules as config.json, in TOML (needs Python 3.11+).
+other_folder = "Misc"
+group_by_year = true
+min_age_hours = 48
+extra_skip_extensions = [".lock"]
+
+[categories]
+Invoices = [".pdf"]
+CAD = [".dwg", ".dxf", ".step", ".stl"]
