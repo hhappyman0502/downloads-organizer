@@ -200,7 +200,7 @@ The code is split so each part can be read on its own:
 | `downloads_organizer/organizer.py` | Planning, moving, logging and undo |
 | `downloads_organizer/cli.py` | Command-line options and output |
 
-GitHub Actions runs the tests on Ubuntu, Windows and macOS with Python 3.9 and 3.13.
+GitHub Actions runs the tests on Ubuntu, Windows and macOS with Python 3.9 and 3.13 (Python 3.9 on Ubuntu runs on the 24.04 image, the newest one that still has it).
 
 ## Credits
 
